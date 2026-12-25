@@ -1,0 +1,104 @@
+/* Slate UI Kit: Three Layer Design Token Architecture
+ * Layer 1: Primitives | Layer 2: Semantic Roles | Layer 3: Component Tokens
+ */
+
+:root {
+  /* Layer 1: Primitive palette */
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cbd5e1;
+  --slate-400: #94a3b8;
+  --slate-500: #64748b;
+  --slate-700: #334155;
+  --slate-800: #1e293b;
+  --slate-900: #0f172a;
+  --slate-950: #090e1a;
+
+  --sky-400: #38bdf8;
+  --sky-500: #0ea5e9;
+  --sky-600: #0284c7;
+  --emerald-400: #4ade80;
+  --emerald-600: #16a34a;
+  --amber-400: #fbbf24;
+  --amber-600: #d97706;
+  --rose-400: #fb7185;
+  --rose-600: #e11d48;
+
+  /* Spacing & typography scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layer 2: Semantic tokens (Dark default) */
+  --bg-canvas: var(--slate-950);
+  --bg-surface: var(--slate-900);
+  --bg-elevated: #141e33;
+  --bg-hover: rgba(148, 163, 184, 0.08);
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.28);
+
+  --text-primary: var(--slate-50);
+  --text-secondary: var(--slate-300);
+  --text-muted: var(--slate-400);
+
+  --accent: var(--sky-400);
+  --accent-solid: var(--sky-600);
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+
+  --status-ok: var(--emerald-400);
+  --status-ok-bg: rgba(34, 197, 94, 0.15);
+  --status-warn: var(--amber-400);
+  --status-warn-bg: rgba(245, 158, 11, 0.16);
+  --status-err: var(--rose-400);
+  --status-err-bg: rgba(244, 63, 94, 0.16);
+
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.42);
+
+  /* Layer 3: Component tokens */
+  --btn-radius: var(--radius-sm);
+  --card-radius: var(--radius-md);
+  --card-padding: var(--space-5);
+  --input-height: 36px;
+  --modal-max-w: 520px;
+}
+
+[data-theme="light"] {
+  --bg-canvas: var(--slate-50);
+  --bg-surface: #ffffff;
+  --bg-elevated: var(--slate-100);
+  --bg-hover: rgba(15, 23, 42, 0.04);
+  --border-subtle: var(--slate-200);
+  --border-strong: var(--slate-300);
+
+  --text-primary: var(--slate-900);
+  --text-secondary: var(--slate-700);
+  --text-muted: var(--slate-500);
+
+  --accent: var(--sky-600);
+  --accent-solid: var(--sky-600);
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(2, 132, 199, 0.1);
+
+  --status-ok: var(--emerald-600);
+  --status-ok-bg: rgba(22, 163, 74, 0.12);
+  --status-warn: var(--amber-600);
+  --status-warn-bg: rgba(217, 119, 6, 0.12);
+  --status-err: var(--rose-600);
+  --status-err-bg: rgba(225, 29, 72, 0.12);
+
+  --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.12);
+}

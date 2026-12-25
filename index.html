@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Slate UI Kit: Zero Dependency Developer UI Components</title>
+  <link rel="stylesheet" href="./src/slate-tokens.css" />
+  <link rel="stylesheet" href="./src/slate-components.css" />
+</head>
+<body>
+  <nav class="sl-nav">
+    <div class="sl-brand"><span class="sl-dot"></span> Slate UI Kit</div>
+    <div class="sl-row">
+      <button class="sl-btn" type="button" data-sl-cmd-open>Command Palette <span class="sl-kbd">Ctrl K</span></button>
+      <button class="sl-btn" type="button" data-sl-theme-toggle>Toggle Theme</button>
+      <button class="sl-btn sl-btn-primary" type="button" data-sl-open="demo-modal">Open Modal</button>
+    </div>
+  </nav>
+
+  <main class="sl-container sl-stack">
+    <section class="sl-card sl-stack">
+      <div>
+        <h1 style="margin:0 0 6px 0; font-size:1.55rem;">Developer Dashboard &amp; Docs UI Kit</h1>
+        <p class="sl-muted" style="margin:0;">Three layer CSS design tokens plus accessible vanilla JS components. Zero build step, zero CDN dependencies.</p>
+      </div>
+      <div class="sl-row">
+        <span class="sl-badge sl-badge-ok">Zero Dependencies</span>
+        <span class="sl-badge sl-badge-info">Dark &amp; Light Tokens</span>
+        <span class="sl-badge sl-badge-warn">Keyboard Accessible</span>
+      </div>
+    </section>
+
+    <section class="sl-grid">
+      <div class="sl-card">
+        <div class="sl-kpi-label">Bundle Weight</div>
+        <div class="sl-kpi-value">&lt; 12 KB</div>
+        <div class="sl-muted" style="font-size:0.82rem; margin-top:4px;">CSS + JS uncompressed</div>
+      </div>
+      <div class="sl-card">
+        <div class="sl-kpi-label">Design Tokens</div>
+        <div class="sl-kpi-value">42</div>
+        <div class="sl-muted" style="font-size:0.82rem; margin-top:4px;">Primitive, semantic, component</div>
+      </div>
+      <div class="sl-card">
+        <div class="sl-kpi-label">Test Coverage</div>
+        <div class="sl-kpi-value">100%</div>
+        <div class="sl-progress" style="margin-top:8px;"><div class="sl-progress-bar" style="width:100%;"></div></div>
+      </div>
+      <div class="sl-card">
+        <div class="sl-kpi-label">Build Step</div>
+        <div class="sl-kpi-value">None</div>
+        <div class="sl-muted" style="font-size:0.82rem; margin-top:4px;">Drop straight into any site</div>
+      </div>
+    </section>
+
+    <section class="sl-card" data-sl-tabs>
+      <div class="sl-tablist" role="tablist" aria-label="Component Demos">
+        <button class="sl-tab" role="tab" aria-selected="true" tabindex="0">Sortable Table</button>
+        <button class="sl-tab" role="tab" aria-selected="false" tabindex="-1">Code &amp; Alerts</button>
+        <button class="sl-tab" role="tab" aria-selected="false" tabindex="-1">Quick Install</button>
+      </div>
+
+      <div class="sl-tabpanel" role="tabpanel">
+        <div class="sl-row" style="margin-bottom:12px;">
+          <input class="sl-input" type="text" placeholder="Filter models..." data-sl-filter="bench-table" />
+          <button class="sl-btn" type="button" onclick="SlateUI.toast('Export ready', 'Filtered table snapshot created.', 'ok')">Trigger Toast</button>
+        </div>
+        <div class="sl-table-wrap">
+          <table class="sl-table" id="bench-table" data-sl-sortable>
+            <thead>
+              <tr>
+                <th data-sort="string">Service</th>
+                <th data-sort="number">Latency (ms)</th>
+                <th data-sort="number">Memory (MB)</th>
+                <th data-sort="string">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="sl-mono">lorascope-svd</td>
+                <td data-val="36">36</td>
+                <td data-val="42">42</td>
+                <td><span class="sl-badge sl-badge-ok">Healthy</span></td>
+              </tr>
+              <tr>
+                <td class="sl-mono">chunkdiff-hybrid</td>
+                <td data-val="12">12</td>
+                <td data-val="18">18</td>
+                <td><span class="sl-badge sl-badge-ok">Healthy</span></td>
+              </tr>
+              <tr>
+                <td class="sl-mono">fp16-reduction</td>
+                <td data-val="84">84</td>
+                <td data-val="128">128</td>
+                <td><span class="sl-badge sl-badge-warn">Warn</span></td>
+              </tr>
+              <tr>
+                <td class="sl-mono">legacy-splitter</td>
+                <td data-val="215">215</td>
+                <td data-val="310">310</td>
+                <td><span class="sl-badge sl-badge-err">Broken Code</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="sl-tabpanel" role="tabpanel" hidden>
+        <div class="sl-stack">
+          <div class="sl-alert sl-alert-ok"><strong>Healthy:</strong> All design tokens resolved cleanly across dark and light modes.</div>
+          <div class="sl-alert sl-alert-warn"><strong>Warning:</strong> Semantic tokens automatically adapt when <code>data-theme="light"</code> is set.</div>
+          <div class="sl-alert sl-alert-err"><strong>Error:</strong> Example destructive status callout using <code>--status-err</code>.</div>
+        </div>
+      </div>
+
+      <div class="sl-tabpanel" role="tabpanel" hidden>
+        <div class="sl-code-wrap">
+          <button class="sl-btn sl-copy-btn" type="button" data-sl-copy>Copy</button>
+          <pre><code>&lt;link rel="stylesheet" href="./slate-tokens.css" /&gt;
+&lt;link rel="stylesheet" href="./slate-components.css" /&gt;
+&lt;script src="./slate-components.js" defer&gt;&lt;/script&gt;</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="sl-backdrop" id="demo-modal" hidden>
+    <div class="sl-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <h2 id="modal-title" style="margin:0 0 8px 0; font-size:1.15rem;">Accessible Modal Dialog</h2>
+      <p class="sl-muted" style="margin:0 0 16px 0;">Press Escape or click the backdrop to close. Zero external JavaScript libraries required.</p>
+      <div class="sl-row" style="justify-content:flex-end;">
+        <button class="sl-btn" type="button" data-sl-close>Cancel</button>
+        <button class="sl-btn sl-btn-primary" type="button" data-sl-close onclick="SlateUI.toast('Saved', 'Modal action confirmed.', 'ok')">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="sl-backdrop" id="sl-cmd-palette" hidden>
+    <div class="sl-dialog" role="dialog" aria-modal="true" aria-label="Command Palette">
+      <input class="sl-input" style="width:100%;" type="text" placeholder="Type a command..." data-sl-cmd-input />
+      <ul class="sl-cmd-list" role="listbox">
+        <li class="sl-cmd-item" role="option" data-action="theme"><span>Toggle Dark / Light Theme</span><span class="sl-kbd">Theme</span></li>
+        <li class="sl-cmd-item" role="option" data-action="toast"><span>Run Diagnostic Toast</span><span class="sl-kbd">Notify</span></li>
+        <li class="sl-cmd-item" role="option" data-action="toast"><span>Export Current Table Snapshot</span><span class="sl-kbd">Export</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="./src/slate-components.js" defer></script>
+</body>
+</html>
