@@ -5,7 +5,24 @@
 
 Zero dependency developer dashboard and documentation UI kit built with a three layer CSS design token architecture (`primitive -> semantic -> component`) and accessible vanilla JavaScript.
 
-No bundler, no npm install, no external CDN requests. Drop 3 files into any HTML page, static site, or web app.
+No bundler, no npm install, no external CDN requests. Drop 3 files (`5.2 KB` total gzipped) into any HTML page, static site, or web app.
+
+Live demo: [smartkamel.github.io/slate-ui-kit](https://smartkamel.github.io/slate-ui-kit/)
+
+![Slate UI Kit interactive demo](assets/slate-demo.gif)
+
+| Dark Theme | Light Theme |
+| :---: | :---: |
+| ![Dark theme preview](assets/preview-dark.png) | ![Light theme preview](assets/preview-light.png) |
+
+## Bundle Footprint
+
+| File | Raw | Gzipped |
+| --- | ---: | ---: |
+| `src/slate-tokens.css` | 2.75 KB | 1.00 KB |
+| `src/slate-components.css` | 7.39 KB | 1.84 KB |
+| `src/slate-components.js` | 9.21 KB | 2.36 KB |
+| **Total** | **19.34 KB** | **5.21 KB** |
 
 ## What Is Included
 
